@@ -1,0 +1,32 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Web
+node_modules/
+dist/
+build/
+
+# C++ / Rust build artifacts
+target/
+out/
+*.exe
+*.obj
+*.pdb
+
+# Scratch / unpacked test archives
+scratch/
+tmp/
+*.log
